@@ -17,7 +17,7 @@ ht-degree: 10%
   + [Installation de Marketo Measure](/help/marketo-measure-main/installing/install-production.md)
   + [Modifier les jeux d’autorisations](/help/marketo-measure-main/installing/modify-permission-sets-production.md)
   + [Partager et masquer des rapports et des tableaux de bord](/help/marketo-measure-main/installing/sharing-reports-production.md)
-  + [Créer le compte  [!DNL Marketo Measure] ](/help/marketo-measure-main/installing/creating-marketo-measure-account-production.md)
+  + [Créer le compte  [!DNL Marketo Measure] &#x200B;](/help/marketo-measure-main/installing/creating-marketo-measure-account-production.md)
 + Intégration {#onboarding}
   + Meilleures pratiques {#best-practices}
     + [Revoir Les Paramètres De Création De Rapports (Pt.1)](/help/marketo-measure-main/onboarding/fundamentals/review-reporting-setting-pt1.md)
@@ -86,7 +86,7 @@ ht-degree: 10%
     + [modèle en W](/help/marketo-measure-main/definitions/attribution/w-shaped-model.md)
     + [Modèle de chemin complet](/help/marketo-measure-main/definitions/attribution/full-path-model.md)
   + Objets CRM {#crm-objects}
-    + [Présentation de la taxonomie  [!DNL Marketo Measure] ](/help/marketo-measure-main/definitions/crm-objects/taxonomy-overview.md)
+    + [Présentation de la taxonomie  [!DNL Marketo Measure] &#x200B;](/help/marketo-measure-main/definitions/crm-objects/taxonomy-overview.md)
     + [Objets CRM](/help/marketo-measure-main/definitions/crm-objects/crm-objects.md)
     + [Objet de lead](/help/marketo-measure-main/definitions/crm-objects/lead-object.md)
     + [Objet du contact](/help/marketo-measure-main/definitions/crm-objects/contact-object.md)
@@ -95,7 +95,7 @@ ht-degree: 10%
     + [Objet BAT](/help/marketo-measure-main/definitions/crm-objects/bat-object.md)
     + [Personne Marketo Measure](/help/marketo-measure-main/definitions/crm-objects/marketo-measure-person.md)
   + Paramètres UTM {#utm-parameters}
-    + [Fonctionnement du balisage  [!DNL Marketo Measure] ](/help/marketo-measure-main/definitions/utm-parameters/how-marketo-measure-tagging-works.md)
+    + [Fonctionnement du balisage  [!DNL Marketo Measure] &#x200B;](/help/marketo-measure-main/definitions/utm-parameters/how-marketo-measure-tagging-works.md)
     + [Connexion des plateformes intégrées à  [!DNL Marketo Measure]](/help/marketo-measure-main/definitions/utm-parameters/connecting-integrated-platforms-with-marketo-measure.md)
     + [Anatomie d’un paramètre UTM](/help/marketo-measure-main/definitions/utm-parameters/anatomy-of-a-utm-parameter.md)
     + [Bonnes pratiques UTM](/help/marketo-measure-main/definitions/utm-parameters/utm-best-practices.md)
